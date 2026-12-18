@@ -3,12 +3,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=miaomiaowu
-PKG_VERSION:=0.9.3
+PKG_VERSION:=0.10.1
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/iluobei/miaomiaowu/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=7d0b1c08483c4b5e7b4685351dfcbb8ead2201ec0bf1be797e43e5b7270ae0cb
+PKG_HASH:=61cafd7ef61e3d46f6baecf03fe5254da4a4041ec78f518acdb3bdb1412ada14
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 
 PKG_LICENSE:=MIT
